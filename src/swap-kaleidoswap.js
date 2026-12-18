@@ -39,7 +39,7 @@ const CACHE_TTL = 5 * 60 * 1000 // 5 minutes
  */
 export default class KaleidoswapProtocol extends SwapProtocol {
   /**
-   * @param {import('@kaleidorg/wdk-wallet-rln').RlnAccount} account - the taker's
+   * @param {import('@kaleidoswap/wdk-wallet-rln').RlnAccount} account - the taker's
    *        RLN account (must expose atomicTaker + getTakerPubkey)
    * @param {KaleidoswapConfig} config
    */
